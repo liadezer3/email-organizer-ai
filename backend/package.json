@@ -1,0 +1,25 @@
+{
+  "name": "email-organizer-backend",
+  "version": "1.0.0",
+  "description": "AI-powered Gmail organizer backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.34.0",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "googleapis": "^140.0.1",
+    "node-cron": "^3.0.3",
+    "twilio": "^4.19.0",
+    "nodemailer": "^6.9.7",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
